@@ -1,0 +1,32 @@
+# NEXUS Finance Dashboard
+
+Dashboard d'analyse financière professionnel.
+
+## Déploiement Vercel (2 minutes)
+
+### Option A — Interface web (le plus simple)
+1. Allez sur [vercel.com](https://vercel.com) → **Sign up** (gratuit)
+2. Cliquez **Add New Project** → **Import Git Repository**
+3. Glissez-déposez ce dossier ou uploadez le zip
+4. Vercel détecte Vite automatiquement → cliquez **Deploy**
+5. Votre URL est prête en ~60 secondes ✅
+
+### Option B — CLI Vercel
+```bash
+npm install
+npm install -g vercel
+vercel login
+vercel --prod
+```
+
+## Développement local
+```bash
+npm install
+npm run dev
+# → http://localhost:5173
+```
+
+## Stack
+- React 19 + Vite
+- Recharts
+- Données simulées (prêt pour brancher AlphaVantage / Yahoo Finance)
